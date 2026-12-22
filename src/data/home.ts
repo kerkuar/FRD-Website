@@ -11,18 +11,18 @@ export const home = {
     // Fonti: Il Progressista 18/11/2026; Il Resto del Carlino 8/6/2026
     why: [
       'Sono una donna del Sud, cresciuta a Roma e fiorita in Europa.',
-      'Lavoravo nel marketing farmaceutico, a Berlino. Nel 2021 aspettavo mio figlio e l’azienda insisteva per una maternità lunga che io non volevo. Mi sono licenziata, e la politica è diventata il mio lavoro.',
+      'Lavoravo nel marketing farmaceutico, a Berlino. Nel 2021 aspettavo un figlio e con il mio compagno volevamo dividerci il congedo. L’azienda insisteva perché la maternità lunga la prendessi io. Volevo tornare al lavoro e ho trovato un muro di gomma. Dopo un anno mi sono licenziata.',
       'Da co-presidente di Volt Europa ho visto il partito passare da uno a cinque eurodeputati. In Parlamento a Roma, invece, Volt non è mai entrato. Voglio portarcelo io.',
     ],
     whyMore: 'La mia storia',
-    battlesT: 'Tre battaglie',
+    battlesT: 'Tre battaglie', battlesMore: 'Come voglio farlo',
     battles: [
       // Fonte: voltitalia.it/right-to-housing
-      { t: 'Casa', h: 'Un fondo europeo permanente', b: 'Con Right to Housing, l’iniziativa dei cittadini europei di cui sono portavoce, chiediamo un fondo europeo per la casa, regole sugli affitti brevi e incentivi per recuperare gli edifici vuoti.', c: 'Firma l’iniziativa', u: 'https://citizens-initiative.europa.eu/initiatives/details/2026/000010_it' },
+      { id: 'casa', t: 'Casa', h: 'Un fondo europeo permanente', b: 'Con Right to Housing, l’iniziativa dei cittadini europei di cui sono portavoce, chiediamo un fondo europeo per la casa, regole sugli affitti brevi e incentivi per recuperare gli edifici vuoti.', c: 'Firma l’iniziativa', u: 'https://citizens-initiative.europa.eu/initiatives/details/2026/000010_it' },
       // Fonte: telenord.it 8/11/2026
-      { t: 'Economia giusta', h: 'Più tasse sui grandi patrimoni, meno sul lavoro', b: 'Chi ha più di 5 milioni di patrimonio netto paghi un’imposta progressiva, dall’1,2 al 2,5%. Con quei soldi si finanziano salari, casa e ricerca. È la proposta che Volt Italia ha approvato a Genova, a novembre.', c: 'Leggi la notizia', u: 'https://telenord.it/volt-dantuono-candidata-alle-politiche-2027-abbraccio-tra-111016' },
+      { id: 'economia', t: 'Economia giusta', h: 'Più tasse sui grandi patrimoni, meno sul lavoro', b: 'Chi ha più di 5 milioni di patrimonio netto paghi un’imposta progressiva, dall’1,2 al 2,5%. Con quei soldi si finanziano salari, casa e ricerca. È la proposta che Volt Italia ha approvato a Genova, a novembre.', c: 'Leggi la notizia', u: 'https://telenord.it/volt-dantuono-candidata-alle-politiche-2027-abbraccio-tra-111016' },
       // Fonte: voltitalia.it 14/12/2026; tuttieuropaventitrenta.eu 20/12/2026
-      { t: 'Europa', h: 'Una difesa comune e Kyiv al tavolo', b: 'Sostengo il diritto dell’Ucraina a difendersi. Agli alleati del centrosinistra ho proposto un patto: sui temi che ci dividono il Parlamento vota libero e il governo resta in piedi.', c: 'Leggi l’articolo', u: 'https://tuttieuropaventitrenta.eu/2026/12/20/per-lucraina-in-italia-serve-un-patto-di-responsabilita-democratica/' },
+      { id: 'europa', t: 'Europa', h: 'Una difesa comune e Kyiv al tavolo', b: 'Sostengo il diritto dell’Ucraina a difendersi. Agli alleati del centrosinistra ho proposto un patto: sui temi che ci dividono il Parlamento vota libero e il governo resta in piedi.', c: 'Leggi l’articolo', u: 'https://tuttieuropaventitrenta.eu/2026/12/20/per-lucraina-in-italia-serve-un-patto-di-responsabilita-democratica/' },
     ],
     feK: 'Il Grattacielo di Ferrara', feT: 'Fuori casa da gennaio',
     // Fonti: ildiariodellavoro.it 21/12/2026; estense.com 4/11/2026; ilrestodelcarlino.it 11/2026
@@ -52,15 +52,15 @@ export const home = {
     whyT: 'Why I’m running',
     why: [
       'I’m a woman from the South of Italy. I grew up in Rome and came into my own in Europe.',
-      'I used to work in pharmaceutical marketing, in Berlin. In 2021 I was expecting my son, and the company kept pushing for a long maternity leave I didn’t want. I quit, and politics became my job.',
+      'I used to work in pharmaceutical marketing, in Berlin. In 2021 I was expecting a child, and my partner and I wanted to share the leave. The company kept pushing for me to take the long one. I wanted to go back to work and hit a wall. After a year I quit.',
       'As co-president of Volt Europa I saw the party go from one MEP to five. Volt has never had a seat in the Italian Parliament. I want to be the one who changes that.',
     ],
     whyMore: 'My story',
-    battlesT: 'Three fights',
+    battlesT: 'Three fights', battlesMore: 'How I want to do it',
     battles: [
-      { t: 'Housing', h: 'A permanent European fund', b: 'I’m a spokesperson for Right to Housing, a European Citizens’ Initiative. We’re asking for a European housing fund, rules on short-term rentals and incentives to bring empty buildings back into use.', c: 'Sign the initiative', u: 'https://citizens-initiative.europa.eu/initiatives/details/2026/000010_en' },
-      { t: 'A fair economy', h: 'Tax large fortunes more, work less', b: 'People with more than €5 million in net wealth should pay a progressive tax, from 1.2 to 2.5%. The money would go to wages, housing and research. Volt Italia approved the proposal in Genoa in November.', c: 'Read the news (in Italian)', u: 'https://telenord.it/volt-dantuono-candidata-alle-politiche-2027-abbraccio-tra-111016' },
-      { t: 'Europe', h: 'Common defence, and Kyiv at the table', b: 'I support Ukraine’s right to defend itself. I’ve offered our centre-left allies a pact: on the issues that divide us, Parliament votes freely and the government stays in office.', c: 'Read the article (in Italian)', u: 'https://tuttieuropaventitrenta.eu/2026/12/20/per-lucraina-in-italia-serve-un-patto-di-responsabilita-democratica/' },
+      { id: 'casa', t: 'Housing', h: 'A permanent European fund', b: 'I’m a spokesperson for Right to Housing, a European Citizens’ Initiative. We’re asking for a European housing fund, rules on short-term rentals and incentives to bring empty buildings back into use.', c: 'Sign the initiative', u: 'https://citizens-initiative.europa.eu/initiatives/details/2026/000010_en' },
+      { id: 'economia', t: 'A fair economy', h: 'Tax large fortunes more, work less', b: 'People with more than €5 million in net wealth should pay a progressive tax, from 1.2 to 2.5%. The money would go to wages, housing and research. Volt Italia approved the proposal in Genoa in November.', c: 'Read the news (in Italian)', u: 'https://telenord.it/volt-dantuono-candidata-alle-politiche-2027-abbraccio-tra-111016' },
+      { id: 'europa', t: 'Europe', h: 'Common defence, and Kyiv at the table', b: 'I support Ukraine’s right to defend itself. I’ve offered our centre-left allies a pact: on the issues that divide us, Parliament votes freely and the government stays in office.', c: 'Read the article (in Italian)', u: 'https://tuttieuropaventitrenta.eu/2026/12/20/per-lucraina-in-italia-serve-un-patto-di-responsabilita-democratica/' },
     ],
     feK: 'The Grattacielo in Ferrara', feT: 'Locked out since January',
     fe: 'In January 2026 the city evacuated the three Grattacielo towers. About 500 people are still out, and some of them are paying a mortgage on a home they can’t enter.',

@@ -1,0 +1,35 @@
+---
+import type { Lang } from '@i18n/ui';
+import { battles } from '@/data/pages';
+interface Props { lang: Lang }
+const c = battles[Astro.props.lang];
+---
+<section class="container-page pt-12 pb-12 md:pt-20">
+  <span class="bar-accent" aria-hidden="true"></span>
+  <h1 class="mt-4 text-5xl md:text-7xl">{c.title}</h1>
+  <p class="mt-6 max-w-2xl text-xl leading-relaxed text-ink-700">{c.lead}</p>
+</section>
+{c.items.map((b, i) => {
+  const dark = i === 1;
+  return (
+  <section id={b.id} class:list={['scroll-mt-20', dark ? 'bg-clay-600 text-white' : 'border-t-2 border-ink-900/10']}>
+    <div class="container-page grid gap-8 py-14 md:grid-cols-12 md:py-20">
+      <div class="md:col-span-4"><h2 class:list={['text-5xl md:text-6xl', !dark && 'text-clay-600']}>{b.t}</h2></div>
+      <div class="md:col-span-8">
+        <h3 class="sr-only">{c.pL}</h3>
+        <p class="text-2xl font-semibold leading-snug">{b.p}</p>
+        <h3 class="mt-10 text-2xl">{c.aL}</h3>
+        <ul class="mt-3">{b.a.map((x) => <li class:list={['border-t py-4 text-lg leading-relaxed', dark ? 'border-white/30' : 'border-ink-900/20']}>{x}</li>)}</ul>
+        <h3 class="mt-8 text-2xl">{c.dL}</h3>
+        {b.d.map((x) => <p class:list={['mt-3 text-lg leading-relaxed', dark ? 'text-white/90' : 'text-ink-700']}>{x}</p>)}
+        <a class="btn-gold mt-8" href={b.u} target="_blank" rel="noopener">{b.c}</a>
+      </div>
+    </div>
+  </section>);
+})}
+<section class="bg-cream-100">
+  <div class="container-page py-14">
+    <h2 class="text-3xl">{c.alsoT}</h2>
+    <div class="mt-6 grid gap-8 md:grid-cols-2">{c.also.map(([t, x]) => <div><p class="text-xl font-bold text-clay-600">{t}</p><p class="mt-2 text-lg leading-relaxed text-ink-700">{x}</p></div>)}</div>
+  </div>
+</section>
