@@ -20,7 +20,7 @@ export const ui = {
     'nav.menu': 'Menu',
     'nav.close': 'Chiudi',
 
-    'home.hero.kicker': 'Già co-presidente di Volt Europa · Portavoce dell’ICE Right to Housing',
+    'home.hero.kicker': 'Candidata di punta di Volt Italia alle politiche 2027 · Portavoce dell’ICE Right to Housing · Già co-presidente di Volt Europa',
     'home.hero.title': 'Costruire l’Europa che ancora non c’è.',
     'home.hero.lead': 'Sono Francesca Romana D’Antuono. Faccio politica europea perché credo che le grandi sfide del nostro tempo — democrazia, clima, giustizia sociale — si vincano insieme, oltre i confini nazionali.',
     'home.hero.cta.primary': 'Conoscimi',
@@ -131,7 +131,7 @@ export const ui = {
     'nav.menu': 'Menu',
     'nav.close': 'Close',
 
-    'home.hero.kicker': 'Former co-president of Volt Europa · Spokesperson for the Right to Housing ECI',
+    'home.hero.kicker': 'Lead candidate for Volt Italia in the 2027 general election · Spokesperson for the Right to Housing ECI · Former co-president of Volt Europa',
     'home.hero.title': 'Building the Europe that doesn’t exist yet.',
     'home.hero.lead': 'I’m Francesca Romana D’Antuono. I work in European politics because the great challenges of our time — democracy, climate, social justice — can only be won together, beyond national borders.',
     'home.hero.cta.primary': 'About me',
