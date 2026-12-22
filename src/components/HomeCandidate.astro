@@ -1,0 +1,133 @@
+---
+/** Home da candidata. Testi in src/data/home.ts, link in src/data/campaign.json. */
+import { localizedPath } from '@i18n/utils';
+import type { Lang } from '@i18n/ui';
+import campaign from '@/data/campaign.json';
+import { home } from '@/data/home';
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+const c = home[lang];
+const { donateUrl, donateUntil, joinVoltUrl } = campaign.support;
+const ext = { target: '_blank', rel: 'noopener' };
+---
+<section class="overflow-hidden">
+  <div class="container-page grid items-center gap-10 pt-10 pb-16 md:grid-cols-12 md:pt-16 md:pb-20">
+    <div class="md:col-span-7">
+      <p class="eyebrow">{c.kicker}</p>
+      <h1 class="mt-4 text-5xl sm:text-6xl lg:text-7xl" style="line-height:1.08">{c.h1a}<span class="highlight-tilt"><span>{c.h1b}</span></span></h1>
+      <p class="mt-6 max-w-xl text-lg leading-relaxed text-ink-700">{c.lead}</p>
+      <div class="mt-8 flex flex-wrap gap-4">
+        <a class="btn-gold" data-donate data-until={donateUntil} href={donateUrl} {...ext}>{c.donate}</a>
+        <a class="btn-outline" href={c.battles[0].u} {...ext}>{c.sign}</a>
+      </div>
+      <p class="mt-5 max-w-md text-sm text-ink-600" data-donate data-until={donateUntil}>{c.donateNote}</p>
+    </div>
+    <div class="relative md:col-span-5">
+      <div class="absolute -right-6 -top-4 bottom-10 left-10 -skew-x-6 bg-clay-600" aria-hidden="true"></div>
+      <div class="absolute -bottom-4 -left-4 h-24 w-40 -skew-x-6 bg-sage-400" aria-hidden="true"></div>
+      <img src="/photos/portrait-about.jpg" alt="Francesca Romana D’Antuono" class="relative aspect-[4/5] w-full rounded-xl object-cover object-top" />
+    </div>
+  </div>
+</section>
+
+<section class="bg-clay-600 text-white">
+  <div class="container-page grid gap-8 py-14 md:grid-cols-12 md:py-20">
+    <div class="md:col-span-4"><span class="bar-accent" aria-hidden="true"></span><h2 class="mt-4 text-4xl md:text-5xl">{c.whyT}</h2></div>
+    <div class="md:col-span-8">
+      <p class="text-2xl font-semibold leading-snug md:text-3xl">{c.why[0]}</p>
+      {c.why.slice(1).map((p) => <p class="mt-5 max-w-2xl text-lg leading-relaxed text-white/90">{p}</p>)}
+      <a class="mt-7 inline-block font-bold text-sage-400 underline underline-offset-4" href={localizedPath('about', lang)}>{c.whyMore}</a>
+    </div>
+  </div>
+</section>
+
+<section class="container-page py-16 md:py-24">
+  <span class="bar-accent" aria-hidden="true"></span>
+  <h2 class="mt-4 text-4xl md:text-6xl">{c.battlesT}</h2>
+  <div class="mt-10 border-t-2 border-ink-900">
+    {c.battles.map((b) => (
+      <div class="grid gap-3 border-b-2 border-ink-900 py-8 md:grid-cols-12 md:gap-8">
+        <h3 class="text-4xl text-clay-600 md:col-span-4 md:text-5xl">{b.t}</h3>
+        <div class="md:col-span-8">
+          <p class="text-xl font-bold leading-snug md:text-2xl">{b.h}</p>
+          <p class="mt-3 max-w-2xl text-lg leading-relaxed text-ink-700">{b.b}</p>
+          <a class="link-underline mt-4 inline-block font-bold text-clay-600" href={b.u} {...ext}>{b.c}</a>
+        </div>
+      </div>
+    ))}
+  </div>
+</section>
+
+<section class="bg-ink-900 text-cream-50">
+  <div class="container-page grid gap-10 py-16 md:grid-cols-12 md:py-20">
+    <div class="md:col-span-6">
+      <p class="eyebrow !text-sage-400">{c.feK}</p>
+      <h2 class="mt-3 text-4xl md:text-6xl">{c.feT}</h2>
+      <p class="mt-5 text-lg leading-relaxed text-cream-100">{c.fe}</p>
+      <a class="btn-gold mt-7" href="https://youtu.be/sH4poIRk3qw" {...ext}>{c.feC}</a>
+    </div>
+    <ul class="md:col-span-6">
+      {c.feL.map(([d, x]) => <li class="border-t border-white/20 py-5"><p class="text-sm font-bold text-sage-400">{d} 2026</p><p class="mt-1 text-lg leading-snug">{x}</p></li>)}
+    </ul>
+  </div>
+</section>
+
+<section class="bg-sage-400">
+  <div class="container-page grid gap-10 py-16 md:grid-cols-12 md:py-20">
+    <div class="md:col-span-5">
+      <p class="eyebrow">{c.caK}</p>
+      <h2 class="mt-3 text-4xl md:text-5xl">{c.caT}</h2>
+      <p class="mt-4 text-lg text-ink-800">{c.caB}</p>
+    </div>
+    <form class="rounded-xl bg-white p-6 md:col-span-7 md:p-8" data-calc data-hi={c.caHi} data-lo={c.caLo} data-err={c.caErr} novalidate>
+      <div class="grid gap-4 sm:grid-cols-2">
+        {[['in', c.caIn, '1800'], ['out', c.caOut, '800']].map(([n, l, ph]) => (
+          <label class="flex flex-col justify-between gap-2 text-sm font-bold">{l}
+            <input name={n} type="number" inputmode="decimal" min="1" placeholder={ph} class="w-full rounded-md border-2 border-ink-900/25 px-4 py-3 text-lg font-normal placeholder:text-ink-400 focus:border-clay-600 focus:outline-none" />
+          </label>))}
+      </div>
+      <button class="btn-primary mt-5">{c.caGo}</button>
+      <div class="mt-5" role="status">
+        <div class="relative hidden h-5 rounded bg-cream-200" data-bar><div class="h-5 rounded bg-clay-600" style="width:0" data-fill></div><div class="absolute -bottom-1 -top-1 w-0.5 bg-ink-900" style="left:40%"></div></div>
+        <p class="mt-3 text-lg font-semibold" data-out></p>
+      </div>
+      <p class="mt-4 border-t border-ink-900/15 pt-4 text-ink-700">{c.caFact} <a class="link-underline text-sm" href="https://ec.europa.eu/eurostat/databrowser/view/ilc_lvho07c/default/table" {...ext}>{c.caSrc}</a></p>
+    </form>
+  </div>
+</section>
+
+<section class="container-page py-16 md:py-24">
+  <div class="flex flex-wrap items-end justify-between gap-4">
+    <div><span class="bar-accent" aria-hidden="true"></span><h2 class="mt-4 text-4xl md:text-5xl">{c.prT}</h2></div>
+    <a class="link-underline font-bold text-clay-600" href={localizedPath('articles', lang)}>{c.prA}</a>
+  </div>
+  <div class="mt-8 grid gap-5 sm:grid-cols-2">
+    {c.press.map(([o, d, t, u]) => (
+      <a class="card block" href={u} {...ext}><p class="text-sm text-ink-600"><b class="text-clay-600">{o}</b>, {d}</p><p class="mt-2 text-xl font-semibold leading-snug">{t}</p></a>))}
+  </div>
+</section>
+
+<section class="border-t-2 border-ink-900/10 bg-cream-100">
+  <div class="container-page flex flex-col items-start gap-5 py-10 md:flex-row md:items-center md:justify-between">
+    <p class="max-w-2xl text-lg text-ink-700">{c.voB}</p>
+    <a class="btn-outline shrink-0" href={joinVoltUrl} {...ext}>{c.voC}</a>
+  </div>
+</section>
+
+<script is:inline>
+  document.querySelectorAll('[data-donate]').forEach(function (e) {
+    if (new Date() > new Date(e.dataset.until + 'T23:59:59')) e.remove();
+  });
+  document.querySelectorAll('[data-calc]').forEach(function (f) {
+    f.addEventListener('submit', function (ev) {
+      ev.preventDefault();
+      var a = parseFloat(f.elements['in'].value), b = parseFloat(f.elements['out'].value);
+      var o = f.querySelector('[data-out]'), bar = f.querySelector('[data-bar]');
+      if (!(a > 0 && b > 0)) { bar.classList.add('hidden'); o.textContent = f.dataset.err; return; }
+      var r = b / a * 100, p = Math.round(r);
+      bar.classList.remove('hidden');
+      f.querySelector('[data-fill]').style.width = Math.min(r, 100) + '%';
+      o.textContent = (r > 40 ? f.dataset.hi : f.dataset.lo).replace('{p}', p);
+    });
+  });
+</script>

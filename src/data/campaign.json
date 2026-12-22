@@ -82,9 +82,11 @@
 
   "support": {
     "_help": "Links for the Partecipa/Support page. VERIFY the Volt links with FRD; donate stays empty until the campaign fundraising channel exists (Italian political-funding rules apply).",
-    "joinVoltUrl": "https://www.voltitalia.org",
+    "joinVoltUrl": "https://www.voltitalia.it",
     "volunteerUrl": "",
-    "donateUrl": "",
+    "donateUrl": "https://www.gofundme.com/f/frd-next-chapter",
+    "_donateHelp": "GoFundMe personale. Dal giorno dopo l'indizione delle elezioni i fondi per la campagna passano solo dal mandatario elettorale (L. 515/1993, art. 7). Dopo donateUntil il pulsante sparisce da solo.",
+    "donateUntil": "2027-03-20",
     "newsletterAnchor": "#newsletter",
     "instagramUrl": "https://www.instagram.com/francescaromana_dantuono/",
     "linkedinUrl": "https://www.linkedin.com/in/thisisfrd/"
