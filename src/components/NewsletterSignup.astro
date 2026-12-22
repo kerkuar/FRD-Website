@@ -23,6 +23,7 @@ const usesBrevo = brevoAction.length > 0;
 const successPath = `${localizedPath('home', lang)}?newsletter=ok`;
 ---
 
+{campaign.newsletter.enabled && (
 <section
   id="newsletter"
   class:list={[
@@ -75,3 +76,4 @@ const successPath = `${localizedPath('home', lang)}?newsletter=ok`;
     </div>
   </div>
 </section>
+)}

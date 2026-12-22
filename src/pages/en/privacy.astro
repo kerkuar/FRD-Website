@@ -1,7 +1,8 @@
 ---
 import Base from '@layouts/Base.astro';
+import campaign from '@/data/campaign.json';
 const lang = 'en' as const;
-const updated = '2 July 2026';
+const updated = '22 December 2026';
 ---
 
 <Base title="Privacy policy" lang={lang} noindex={false}>
@@ -15,13 +16,13 @@ const updated = '2 July 2026';
     <div class="prose-custom mt-8 space-y-6 text-ink-700 leading-relaxed">
       <div>
         <h2 class="text-xl text-ink-900">Data controller</h2>
-        <p class="mt-2">Francesca Romana D’Antuono — contact: francescaromanadantuono.frd@gmail.com</p>
+        <p class="mt-2">Francesca Romana D’Antuono — contact: francescaromana.dantuono@volteuropa.org</p>
       </div>
 
       <div>
         <h2 class="text-xl text-ink-900">What we collect and why</h2>
         <p class="mt-2"><strong>Contact form.</strong> Name, email, organisation (optional) and message, used exclusively to reply to your request. Forms are handled by Netlify (the site's hosting provider); data is never shared with third parties or used for other purposes.</p>
-        <p class="mt-2"><strong>Newsletter.</strong> The email address you provide is used only to send the newsletter. You can unsubscribe at any time via the link in every email or by writing to the contact above. The legal basis is consent (Art. 6.1.a GDPR), which you can withdraw at any time.</p>
+        {campaign.newsletter.enabled && (<p class="mt-2"><strong>Newsletter.</strong> The email address you provide is used only to send the newsletter. You can unsubscribe at any time via the link in every email or by writing to the contact above. The legal basis is consent (Art. 6.1.a GDPR), which you can withdraw at any time.</p>)}
         <p class="mt-2"><strong>Visit statistics.</strong> The site uses (or will use) GoatCounter, an analytics tool that sets no cookies and does not track individual visitors: it records only aggregate, anonymous data (page visited, country, device type). For this reason no consent banner is required.</p>
       </div>
 
@@ -32,7 +33,7 @@ const updated = '2 July 2026';
 
       <div>
         <h2 class="text-xl text-ink-900">Where data is stored</h2>
-        <p class="mt-2">The site is hosted on Netlify. Form data stays in the site's management dashboard and is accessible only to the controller and to the people maintaining the site on her behalf.</p>
+        <p class="mt-2">The site is hosted on Netlify. Form data stays in the site's management dashboard, and a copy is emailed to the address above. It is accessible only to the controller and to the people maintaining the site on her behalf.</p>
       </div>
 
       <div>

@@ -1,7 +1,8 @@
 ---
 import Base from '@layouts/Base.astro';
+import campaign from '@/data/campaign.json';
 const lang = 'it' as const;
-const updated = '2 luglio 2026';
+const updated = '22 dicembre 2026';
 ---
 
 <Base title="Privacy policy" lang={lang} noindex={false}>
@@ -15,13 +16,13 @@ const updated = '2 luglio 2026';
     <div class="prose-custom mt-8 space-y-6 text-ink-700 leading-relaxed">
       <div>
         <h2 class="text-xl text-ink-900">Titolare del trattamento</h2>
-        <p class="mt-2">Francesca Romana D’Antuono — contatto: francescaromanadantuono.frd@gmail.com</p>
+        <p class="mt-2">Francesca Romana D’Antuono — contatto: francescaromana.dantuono@volteuropa.org</p>
       </div>
 
       <div>
         <h2 class="text-xl text-ink-900">Quali dati raccogliamo e perché</h2>
         <p class="mt-2"><strong>Modulo di contatto.</strong> Nome, email, organizzazione (facoltativa) e messaggio, usati esclusivamente per rispondere alla richiesta. I moduli sono gestiti da Netlify (hosting del sito); i dati non vengono ceduti a terzi né usati per altre finalità.</p>
-        <p class="mt-2"><strong>Newsletter.</strong> L’indirizzo email fornito con l’iscrizione è usato solo per inviare la newsletter. È possibile cancellarsi in qualsiasi momento con il link presente in ogni email o scrivendo al contatto sopra. La base giuridica è il consenso (art. 6.1.a GDPR), revocabile in ogni momento.</p>
+        {campaign.newsletter.enabled && (<p class="mt-2"><strong>Newsletter.</strong> L’indirizzo email fornito con l’iscrizione è usato solo per inviare la newsletter. È possibile cancellarsi in qualsiasi momento con il link presente in ogni email o scrivendo al contatto sopra. La base giuridica è il consenso (art. 6.1.a GDPR), revocabile in ogni momento.</p>)}
         <p class="mt-2"><strong>Statistiche di visita.</strong> Il sito usa (o userà) GoatCounter, uno strumento di statistica che non usa cookie e non traccia i visitatori individualmente: registra solo dati aggregati e anonimi (pagina visitata, paese, tipo di dispositivo). Per questo non è richiesto alcun banner di consenso.</p>
       </div>
 
@@ -32,7 +33,7 @@ const updated = '2 luglio 2026';
 
       <div>
         <h2 class="text-xl text-ink-900">Dove sono conservati i dati</h2>
-        <p class="mt-2">Il sito è ospitato su Netlify. I dati dei moduli restano nel pannello di gestione del sito e sono accessibili solo al titolare e alle persone che curano il sito per suo conto.</p>
+        <p class="mt-2">Il sito è ospitato su Netlify. I dati dei moduli restano nel pannello di gestione del sito e una copia arriva via email all’indirizzo indicato sopra. Sono accessibili solo al titolare e alle persone che curano il sito per suo conto.</p>
       </div>
 
       <div>
