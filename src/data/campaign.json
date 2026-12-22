@@ -9,6 +9,8 @@
   },
 
   "newsletter": {
+    "_enabledHelp": "false = il riquadro newsletter non compare da nessuna parte. Rimettere true quando si parte.",
+    "enabled": false,
     "_help": "Signups currently go to Netlify Forms (see dashboard > Forms > newsletter). When you create the free Brevo account, paste the Brevo form URL below and the box switches automatically. Instructions in LAUNCH_CHECKLIST.md.",
     "brevoFormAction": ""
   },
